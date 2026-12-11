@@ -58,7 +58,7 @@ const readEntryData = (entry: PreviewProps['entry']): Record<string, unknown> =>
 const containerStyle: Record<string, string> = {
 	position: 'relative',
 	width: '100%',
-	height: '100%',
+	height: '100vh',
 	display: 'flex',
 	flexDirection: 'column'
 };
