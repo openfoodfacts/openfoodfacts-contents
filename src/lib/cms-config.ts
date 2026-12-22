@@ -44,6 +44,7 @@ const pageFields = [
  * A new page is added by appending an entry here.
  */
 export const pages = [
+	{ name: 'code-of-conduct', label: 'Code of Conduct' },
 	{ name: 'terms-of-use', label: 'Terms of Use' },
 	{ name: 'who-we-are', label: 'Who We Are' },
 	{ name: 'data', label: 'Data' },
