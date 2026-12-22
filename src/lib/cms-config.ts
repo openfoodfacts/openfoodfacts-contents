@@ -46,6 +46,10 @@ const pageFields = [
 export const pages = [
 	{ name: 'terms-of-use', label: 'Terms of Use' },
 	{ name: 'who-we-are', label: 'Who We Are' },
+	{
+		name: 'open-food-facts-vision-mission-values-and-programs',
+		label: 'Vision, Mission, Values and Programs'
+	},
 	{ name: 'data', label: 'Data' },
 	{ name: 'discover', label: 'Discover' }
 ];
