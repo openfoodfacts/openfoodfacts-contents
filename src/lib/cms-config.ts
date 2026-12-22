@@ -45,6 +45,7 @@ const pageFields = [
  */
 export const pages = [
 	{ name: 'terms-of-use', label: 'Terms of Use' },
+	{ name: 'legal', label: 'Legal' },
 	{ name: 'who-we-are', label: 'Who We Are' },
 	{ name: 'data', label: 'Data' },
 	{ name: 'discover', label: 'Discover' }

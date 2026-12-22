@@ -127,7 +127,7 @@ built-in preview is used unchanged.
 
 ### Collections
 
-A single **file collection** named `pages` manages four fixed pages. Each page is one Markdown file per locale, resolved via the `{{locale}}` placeholder in the `file` path:
+A single **file collection** named `pages` manages a fixed list of pages. Each page is one Markdown file per locale, resolved via the `{{locale}}` placeholder in the `file` path:
 
 ```
 content/en/terms-of-use.md
